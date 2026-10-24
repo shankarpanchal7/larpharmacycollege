@@ -375,9 +375,9 @@
                 <li class="dropdown-header header_li_underline mont mt-2">Events (Gallery)</li>
                 <li><a href="Co_ciericules_Activities.php"><i
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Co-Curricular Activities</a></li>
-                <li><a href="cultural_events.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Cultural
+                <li><a href="/cultural_events.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Cultural
                     Events</a></li>
-                <li><a href="out_reach.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Outreach
+                <li><a href="/out_reach.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Outreach
                     Events</a></li>
                 <li><a href="/news-gallery.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;News
                     Gallery</a></li>
