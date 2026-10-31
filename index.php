@@ -381,6 +381,13 @@ include_once("components/header_b.php"); ?>
                   <p><a target="_blank" href="/college-storage/RECRUITMENTS staff selection.pdf">Click here</a></p>
                 </div>
               </div>
+              <div class="feature-box">
+                <div class="feature-desc">
+                  <img src="/img/new_icon.gif">
+                  <h4><b>🔔 Admission Notice 2026-2027</b></h4>
+                  <p><a target="_blank" href="/college-storage/Admission Notice 2026-2027.jpeg">Click here</a></p>
+                </div>
+              </div>
               <!-- <div class="feature-box">
                 <div class="feature-desc">
                   <img src="/img/new_icon.gif">
