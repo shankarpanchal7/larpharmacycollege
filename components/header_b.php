@@ -119,16 +119,16 @@
                   <div class="col-sm-4">
                     <ul class="my-sub-menu-nav">
                       <li class="dropdown-header header_li_underline mont">Approvals</li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;PCI Approval</a></li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;DTE Approval</a></li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;DBATU Affiliation</a>
+                      <li><a target="_blank" href="/college-storage/approvals/PCI Approval.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;PCI Approval</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/DTE Affiliation.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;DTE Approval</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/DBATU Affiliation.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;DBATU Affiliation</a>
                       </li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;MSBTE Affiliation</a>
+                      <li><a target="_blank" href="/college-storage/approvals/MSBTE Affiliation.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;MSBTE Affiliation</a>
                       </li>
                       <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;NIRF</a></li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FRA Fees</a></li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FFC Fees</a></li>
-                      <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;AISHE</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/FRA.jpeg"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FRA Fees</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/FFC.jpeg"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FFC Fees</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/AISHE.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;AISHE</a></li>
                     </ul>
                   </div>
                 </div>
@@ -275,9 +275,9 @@
               <a class="dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true"
                 aria-expanded="false">Training & Placement (T&P)</a>
               <ul class="my-sub-menu dropdown-menu md-dropdown-menu">
-                <li><a href="/training-career-guidance-cell.php"><i
+                <li><a target="_blank" href="/college-storage/training-and-placement/Training & Placement Cell.pdf"><i
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Training & Placement Cell</a></li>
-                <li><a href="/Placement-and-campus-drive.php"><i
+                <li><a target="_blank" href="/college-storage/training-and-placement/Placement.pdf"><i
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Placement</a></li>
                 <li><a href="/higher-studies.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Higher
                     Studies</a></li>
@@ -366,14 +366,16 @@
                 <li class="dropdown-header header_li_underline mont">Gallery</li>
                 <li class="dropdown-header header_li_underline mont">Newsletters</li>
                 <li><a href="/college-storage/newsletters/Newsletter Issue 1.pdf" target="_blank"><i
-                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Issue 1</a></li>
+                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Volume 1 Issue 1</a></li>
                 <li><a href="/college-storage/newsletters/Newsletter Issue 2.pdf" target="_blank"><i
-                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Issue 2</a></li>
+                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Volume 1 Issue 2</a></li>
                 <li><a href="/college-storage/newsletters/Newsletter Issue 3.pdf" target="_blank"><i
-                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Issue 3</a></li>
+                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Volume 1 Issue 3</a></li>
+                <li><a href="/college-storage/newsletters/volume_2_Issue_1.pdf" target="_blank"><i
+                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Newsletter Volume 2 Issue 1</a></li>
                 <li><a href="/nss.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;NSS</a></li>
                 <li class="dropdown-header header_li_underline mont mt-2">Events (Gallery)</li>
-                <li><a href="Co_ciericules_Activities.php"><i
+                <li><a href="/co_curricular_activities.php"><i
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Co-Curricular Activities</a></li>
                 <li><a href="/cultural_events.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Cultural
                     Events</a></li>
