@@ -279,6 +279,9 @@
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Training & Placement Cell</a></li>
                 <li><a target="_blank" href="/college-storage/training-and-placement/Placement.pdf"><i
                       class="fa fa-angle-double-right text-secondary"></i>&nbsp;Placement</a></li>
+
+                <li><a href="/placement-gallery.php"><i
+                      class="fa fa-angle-double-right text-secondary"></i>&nbsp;Placement Gallery</a></li>
                 <li><a href="/higher-studies.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Higher
                     Studies</a></li>
                 <li><a href="/our-recruiters.php"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Our Recruiters</a></li>
