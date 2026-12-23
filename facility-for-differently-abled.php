@@ -87,13 +87,13 @@
                 <img src="/img/facility_da/1.jpeg" alt="Facility for Differently-Abled View 1" loading="lazy">
             </a>
 
-            <a class="masonry-item" data-fancybox="da-gallery" href="/img/facility_da/2.jpeg" data-caption="Facility for Differently-Abled - View 2">
+            <!-- <a class="masonry-item" data-fancybox="da-gallery" href="/img/facility_da/2.jpeg" data-caption="Facility for Differently-Abled - View 2">
                 <img src="/img/facility_da/2.jpeg" alt="Facility for Differently-Abled View 2" loading="lazy">
-            </a>
+            </a> -->
 
-            <a class="masonry-item" data-fancybox="da-gallery" href="/img/facility_da/3.jpeg" data-caption="Facility for Differently-Abled - View 3">
+            <!-- <a class="masonry-item" data-fancybox="da-gallery" href="/img/facility_da/3.jpeg" data-caption="Facility for Differently-Abled - View 3">
                 <img src="/img/facility_da/3.jpeg" alt="Facility for Differently-Abled View 3" loading="lazy">
-            </a>
+            </a> -->
 
             <a class="masonry-item" data-fancybox="da-gallery" href="/img/facility_da/4.jpeg" data-caption="Facility for Differently-Abled - View 4">
                 <img src="/img/facility_da/4.jpeg" alt="Facility for Differently-Abled View 4" loading="lazy">

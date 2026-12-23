@@ -35,32 +35,38 @@
               <a href="/"><img class="logo-top" alt="logo" src="/img/logo_tr_no_bg.png"></a>
             </div>
           </div>
-          <div class="col-md-8 header-mid-box">
-            <div class="title title-2">
-              <h2 class="color-white">Shri. Dadapatil Rajale Shikshan Sanstha's</h2>
-            </div>
-            <div class="title title-1">
-              <h1 class="color-white">Loknete Appasaheb Rajale College of Pharmacy</h1>
-            </div>
-            <div class="title title-3">
-              <p class="color-white text-bold">
-                Adinathnagar, Tq. Pathardi, Dist. Ahilyanagar - 414505 <br>
+          <div class="col-md-10 header-mid-box row">
+              <div class="col-10">
+                <div class="title title-2">
+                  <h2 class="color-white">Shri. Dadapatil Rajale Shikshan Sanstha's</h2>
+                </div>
+                <div class="title title-1">
+                  <h1 class="color-white">Loknete Appasaheb Rajale College of Pharmacy</h1>
+                </div>
+                <div class="title title-3">
+                  <p class="color-white text-bold">
+                    Adinathnagar, Tq. Pathardi, Dist. Ahilyanagar - 414505 <br>
 
-                Approved by DTE, Mumbai, PCI, New Delhi and Affiliated to DBATU, Lonere, Raigad and MSBTE, Mumbai.
-              </p>
+                    Approved by DTE, Mumbai, PCI, New Delhi and Affiliated to DBATU, Lonere, Raigad and MSBTE, Mumbai.
+                  </p>
+                </div>
+                <div class="d-flex flex-row justify-content-center">
+                  <div class="approvals"><img src="img/approvals/DTE.png" alt="DTE"></div>
+                  <div class="approvals"><img src="img/approvals/DBATU.jpg" alt="DBATU"></div>
+                  <div class="approvals"><img src="img/approvals/MSBTE.png" alt="MSBTE"></div>
+                  <div class="approvals"><img src="img/approvals/PCI.png" alt="PCI"></div>
+                  <div class="approvals"><img src="img/approvals/HTE.png" alt="HTE"></div>
+                </div>
             </div>
-            <div class="d-flex flex-row justify-content-center">
-              <div class="approvals"><img src="img/approvals/DTE.png" alt="DTE"></div>
-              <div class="approvals"><img src="img/approvals/DBATU.jpg" alt="DBATU"></div>
-              <div class="approvals"><img src="img/approvals/MSBTE.png" alt="MSBTE"></div>
-              <div class="approvals"><img src="img/approvals/PCI.png" alt="PCI"></div>
-              <div class="approvals"><img src="img/approvals/HTE.png" alt="HTE"></div>
+            <div class="col-2" style="align-self: center;flex-wrap: wrap; justify-content: center;">
+              <div class="col-md-3 d-flex" style="align-self: center;flex-wrap: wrap; justify-content: center;">
+                <img style="border-radius: 10px;object-fit: cover;height: 115px;" src="/img/trust.jpeg" alt="">
+              </div>
             </div>
           </div>
 
-          <div class="col-md-2 d-flex" style="align-self: center;flex-wrap: wrap; justify-content: center;">
-            <img style="border-radius: 10px;object-fit: cover;height: 135px;" src="/img/trust.jpeg" alt="">
-          </div>
+
+          
         </div>
       </div>
     </div>
@@ -127,7 +133,7 @@
                       </li>
                       <li><a href="#"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;NIRF</a></li>
                       <li><a target="_blank" href="/college-storage/approvals/FRA.jpeg"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FRA Fees</a></li>
-                      <li><a target="_blank" href="/college-storage/approvals/FFC.jpeg"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FFC Fees</a></li>
+                      <li><a target="_blank" href="/college-storage/approvals/FFC.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;FFC Fees</a></li>
                       <li><a target="_blank" href="/college-storage/approvals/AISHE.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;AISHE</a></li>
                     </ul>
                   </div>
@@ -304,6 +310,9 @@
                       </li>
                       <li><a target="_blank" href="https://larcp.vriddhionline.com/"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;College ERP Portal</a></li>
               
+                      <li class="dropdown-header header_li_underline" style="margin-top: 1rem;">Student Support</li>
+                      <li><a target="_blank" href="https://forms.gle/uooYgDu2E3aTrE1R6"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;SHe Box Grievance</a></li>
+                      <li><a target="_blank" href="https://forms.gle/pxVLrX1KD6ZBn9fe9"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Student Grievance Box</a></li>
                     </ul>
                   </div>
                   <div class="col-md-3">
@@ -327,7 +336,6 @@
                       <li><a target="_blank" href="/college-storage/Green club Committee (GCC).pdf"><i
                             class="fa fa-angle-double-right text-secondary"></i>&nbsp;Green Club Committee</a></li>
                       <li><a target="_blank" href="/college-storage/Red Ribbon Club Committee.pdf"><i class="fa fa-angle-double-right text-secondary"></i>&nbsp;Red Ribbon Club</a>
-                      </li>
                     </ul>
                   </div>
                   <div class="col-md-3">
